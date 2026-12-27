@@ -1,0 +1,6 @@
+{
+  "name": "King PC Planner",
+  "description": "PC Build Planner by King Computer & Services — AI-powered custom PC builds from shop stock, compatibility checks, GST quote PDFs, and WhatsApp sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

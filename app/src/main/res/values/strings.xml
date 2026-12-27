@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">King PC Planner</string>
+    <string name="brand_business_name">King Computer &amp; Services</string>
+    <string name="brand_since">Since 2017</string>
+    <string name="brand_address">E5/110, Nand Nagri Mandoli, Delhi 110093</string>
+    <string name="brand_phone_display">+91 87003 35822</string>
+    <string name="brand_website">kingcomputer.co.in</string>
+    <string name="brand_gstin">07ATHPY0978P1ZL</string>
+    <string name="brand_footer_thanks">Thank you for choosing King Computer</string>
+    <string name="splash_tagline">PC Build Planner • Apna Sahi PC Chunein</string>
+    <string name="action_call_shop">Call Shop</string>
+    <string name="action_whatsapp_shop">WhatsApp Shop</string>
+    <string name="action_plan_pc">Plan My PC</string>
+    <string name="action_download_pdf">Download Quote PDF</string>
+    <string name="action_share_whatsapp">Share on WhatsApp</string>
+    <string name="action_save_quote">Save Quote</string>
+    <string name="nav_plan">Plan PC</string>
+    <string name="nav_history">History</string>
+    <string name="nav_admin">Admin</string>
+    <string name="cd_king_logo">King Computer &amp; Services logo</string>
+    <string name="cd_hero_banner">Custom desktop PC illustration</string>
+</resources>
